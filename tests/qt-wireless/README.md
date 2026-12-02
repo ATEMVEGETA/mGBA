@@ -52,7 +52,7 @@ requested link type changes. This suite does not open forty frontend windows or 
 forty emulated CPUs.
 
 This is not gameplay, wireless protocol throughput, frontend CPU concurrency,
-audio, visual-rendering, real-button or Playnite coverage. It supplements the
+audio, visual-rendering or real-button coverage. It supplements the
 RFU protocol/native-owner suites and does not prove game compatibility. The
 runner currently targets this Windows Qt 5/UCRT64 Ninja layout and retains
 its generated fixture directory for inspection; it never deletes anything.
